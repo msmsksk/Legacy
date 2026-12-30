@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-pixel: var(--f-pixel), monospace;
+  --font-sans: var(--f-sans), system-ui, sans-serif;
+}
+
+body { background: #0f0f17; color: #e8e7f2; }
+.btn { display: inline-block; border-radius: 8px; padding: .85rem 1.5rem; font-weight: 700; text-align: center; cursor: pointer; }
+.btn:active { transform: translateY(4px); box-shadow: none; }
+:focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

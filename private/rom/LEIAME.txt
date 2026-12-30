@@ -1,0 +1,1 @@
+Coloque aqui o arquivo da ROM com o nome legacy.sfc (nunca em /public).

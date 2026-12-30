@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*
+!.env.example
+private/rom/*
+!private/rom/LEIAME.txt
+next-env.d.ts

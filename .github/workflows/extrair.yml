@@ -1,0 +1,19 @@
+name: extrair
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          ls *.zip || exit 0
+          unzip -o "*.zip"
+          cp -r legacy/. .
+          rm -rf legacy *.zip
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "site"
+          git push

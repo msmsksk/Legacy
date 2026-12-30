@@ -14,6 +14,7 @@ export default async function Home() {
 
   return (
     <main className="mx-auto max-w-5xl space-y-16 px-5 py-12">
+      <img src="/banner.png" alt="The Legacy of the World" className="w-full rounded-2xl" />
       <header className="grid items-center gap-10 md:grid-cols-[1.3fr_1fr]">
         <div>
           <h1 className="font-pixel text-2xl leading-relaxed [text-shadow:4px_4px_0_#4c1d95] sm:text-4xl sm:leading-relaxed">

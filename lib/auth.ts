@@ -4,6 +4,7 @@ import DiscordProvider from "next-auth/providers/discord";
 export const authOptions: NextAuthOptions = {
   providers: [
     DiscordProvider({
+            issuer: "https://discord.com",
       clientId: process.env.DISCORD_CLIENT_ID!,
       clientSecret: process.env.DISCORD_CLIENT_SECRET!,
       authorization: { params: { scope: "identify" } },

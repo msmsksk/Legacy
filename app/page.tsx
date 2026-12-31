@@ -29,9 +29,7 @@ export default async function Home() {
         </div>
 
         {/* Capa em forma de cartucho. Troque o miolo por <img src="/capa.png" /> */}
-        <div aria-label="Capa do jogo (em breve)" role="img"
-          className="mx-auto w-full max-w-xs rounded-t-3xl rounded-b-md bg-[#b9b7c6] p-4 pb-8 shadow-[10px_10px_0_#312e81]">
-          <div className="mb-3 space-y-1.5">
+        <img src="image_79e19f50.jpg" alt="Capa de The Legacy of the World" className="w-full rounded-md" />
             {[0, 1, 2].map((i) => <div key={i} className="h-1.5 rounded bg-[#8d8a9e]" />)}
           </div>
           <div className="flex aspect-[4/3] items-center justify-center rounded-md bg-gradient-to-b from-indigo-900 via-purple-700 to-amber-500 p-4">

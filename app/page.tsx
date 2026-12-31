@@ -29,7 +29,7 @@ export default async function Home() {
         </div>
 
         {/* Capa em forma de cartucho. Troque o miolo por <img src="/capa.png" /> */}
-        <img src="image_79e19f50.jpg" alt="Capa de The Legacy of the World" className="w-full rounded-md" />
+        <img src="/image_79e19f50.jpg" alt="Capa de The Legacy of the World" className="w-full rounded-md" />
             {[0, 1, 2].map((i) => <div key={i} className="h-1.5 rounded bg-[#8d8a9e]" />)}
           </div>
           <div className="flex aspect-[4/3] items-center justify-center rounded-md bg-gradient-to-b from-indigo-900 via-purple-700 to-amber-500 p-4">
